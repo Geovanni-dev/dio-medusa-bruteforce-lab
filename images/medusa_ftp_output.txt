@@ -1,0 +1,27 @@
+ERROR: [ftp.mod] Server sent 530 response (rejected username).
+CRITICAL: Unknown ftp.mod module state -1
+ERROR: [ftp.mod] Server sent 530 response (rejected username).
+CRITICAL: Unknown ftp.mod module state -1
+Medusa v2.3_devel [http://www.foofus.net] (C) JoMo-Kun / Foofus Networks <jmk@foofus.net>
+
+2026-12-18 23:53:08 ACCOUNT CHECK: [ftp] Host: 127.0.0.1 (1 of 1, 0 complete) User: teste (1 of 5, 0 complete) Password: 123456 (1 of 6 complete)
+2026-12-18 23:53:08 ACCOUNT FOUND: [ftp] Host: 127.0.0.1 User: teste Password: 123456 [SUCCESS]
+2026-12-18 23:53:11 ACCOUNT CHECK: [ftp] Host: 127.0.0.1 (1 of 1, 0 complete) User: admin (2 of 5, 1 complete) Password: 123456 (1 of 6 complete)
+2026-12-18 23:53:11 ACCOUNT CHECK: [ftp] Host: 127.0.0.1 (1 of 1, 0 complete) User: teste (1 of 5, 1 complete) Password: password (2 of 6 complete)
+2026-12-18 23:53:14 ACCOUNT CHECK: [ftp] Host: 127.0.0.1 (1 of 1, 0 complete) User: admin (2 of 5, 1 complete) Password: password (2 of 6 complete)
+2026-12-18 23:53:18 ACCOUNT CHECK: [ftp] Host: 127.0.0.1 (1 of 1, 0 complete) User: admin (2 of 5, 1 complete) Password: admin (3 of 6 complete)
+2026-12-18 23:53:20 ACCOUNT CHECK: [ftp] Host: 127.0.0.1 (1 of 1, 0 complete) User: admin (2 of 5, 1 complete) Password: qwerty (4 of 6 complete)
+2026-12-18 23:53:23 ACCOUNT CHECK: [ftp] Host: 127.0.0.1 (1 of 1, 0 complete) User: admin (2 of 5, 1 complete) Password: letmein (5 of 6 complete)
+2026-12-18 23:53:26 ACCOUNT CHECK: [ftp] Host: 127.0.0.1 (1 of 1, 0 complete) User: admin (2 of 5, 1 complete) Password: 123456789 (6 of 6 complete)
+2026-12-18 23:53:29 ACCOUNT CHECK: [ftp] Host: 127.0.0.1 (1 of 1, 0 complete) User: ftpuser (4 of 5, 2 complete) Password: 123456 (1 of 6 complete)
+2026-12-18 23:53:32 ACCOUNT CHECK: [ftp] Host: 127.0.0.1 (1 of 1, 0 complete) User: ftpuser (4 of 5, 2 complete) Password: password (2 of 6 complete)
+2026-12-18 23:53:35 ACCOUNT CHECK: [ftp] Host: 127.0.0.1 (1 of 1, 0 complete) User: ftpuser (4 of 5, 2 complete) Password: admin (3 of 6 complete)
+2026-12-18 23:53:38 ACCOUNT CHECK: [ftp] Host: 127.0.0.1 (1 of 1, 0 complete) User: ftpuser (4 of 5, 2 complete) Password: qwerty (4 of 6 complete)
+2026-12-18 23:53:40 ACCOUNT CHECK: [ftp] Host: 127.0.0.1 (1 of 1, 0 complete) User: ftpuser (4 of 5, 2 complete) Password: letmein (5 of 6 complete)
+2026-12-18 23:53:44 ACCOUNT CHECK: [ftp] Host: 127.0.0.1 (1 of 1, 0 complete) User: ftpuser (4 of 5, 2 complete) Password: 123456789 (6 of 6 complete)
+2026-12-18 23:53:47 ACCOUNT CHECK: [ftp] Host: 127.0.0.1 (1 of 1, 0 complete) User: guest (5 of 5, 3 complete) Password: 123456 (1 of 6 complete)
+2026-12-18 23:53:50 ACCOUNT CHECK: [ftp] Host: 127.0.0.1 (1 of 1, 0 complete) User: guest (5 of 5, 3 complete) Password: password (2 of 6 complete)
+2026-12-18 23:53:53 ACCOUNT CHECK: [ftp] Host: 127.0.0.1 (1 of 1, 0 complete) User: guest (5 of 5, 3 complete) Password: admin (3 of 6 complete)
+2026-12-18 23:53:56 ACCOUNT CHECK: [ftp] Host: 127.0.0.1 (1 of 1, 0 complete) User: guest (5 of 5, 3 complete) Password: qwerty (4 of 6 complete)
+2026-12-18 23:53:59 ACCOUNT CHECK: [ftp] Host: 127.0.0.1 (1 of 1, 0 complete) User: guest (5 of 5, 3 complete) Password: letmein (5 of 6 complete)
+2026-12-18 23:54:02 ACCOUNT CHECK: [ftp] Host: 127.0.0.1 (1 of 1, 0 complete) User: guest (5 of 5, 3 complete) Password: 123456789 (6 of 6 complete)
